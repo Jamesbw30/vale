@@ -70,3 +70,29 @@ button:hover {
     font-size: clamp(16px, 4vw, 22px);
     font-family: 'Playfair Display', serif;
 }
+#success {
+    animation: fadeIn 4s ease forwards;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+.screen {
+    transition: opacity 2s ease;
+}
+
+.hidden {
+    opacity: 0;
+    pointer-events: none;
+}
+
+.yes {
+    transform: scale(1.35);
+}
